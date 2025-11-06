@@ -1,0 +1,6 @@
+Flask>=2.0
+pymongo>=4.0
+Flask-PyMongo>=2.3
+python-dateutil>=2.8
+pytest>=7.0
+mongomock>=4.0
